@@ -17,5 +17,5 @@ Problem Situation: The primary stakeholders for our project would most likely be
 
 Why does it matter?: Leading back to the problem statement, this matters because our group wishes to find out if alcohol actually is the cause of an improvement in mood. Our research will provide basic evidence for alcohol companies and governments in their decisions on how to regulate alcohol sales for the benefit of the public or even whether or not it would be successful in various countries.
 
-How will it be addressed?: 
+How will it be addressed?: Our research will be conducted by analyzing the data found between multiple data sets, a minimum of two as of now. We will be using this data to present our findings and observations in an aesthetically clear and concise manner. One manner of doing so would be using R Studio’s ggplot2 package in order to create the appropriate data visualizations.
 
