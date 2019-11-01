@@ -19,3 +19,8 @@ Why does it matter?: Leading back to the problem statement, this matters because
 
 How will it be addressed?: Our research will be conducted by analyzing the data found between multiple data sets, a minimum of two as of now. We will be using this data to present our findings and observations in an aesthetically clear and concise manner. One manner of doing so would be using R Studio’s ggplot2 package in order to create the appropriate data visualizations.
 
+Research Questions:
+1) How does alcohol consumption correlate with happiness levels in different countries?
+2) How does GDP affect alcohol consumption in different countries?
+
+Possible Data Sets:
