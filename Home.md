@@ -24,3 +24,4 @@ Research Questions:
 2) How does GDP affect alcohol consumption in different countries?
 
 Possible Data Sets:
+1) [Data Set 1: Happiness and Alcohol Consumption ](https://www.kaggle.com/marcospessotto/happiness-and-alcohol-consumption?fbclid=IwAR1m6_iknYXQGdBuRtb7G045el3rqqG3vXUjtRrya1EH_D-WxDiHxU0yBy0): 
