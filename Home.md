@@ -28,5 +28,9 @@ Possible Data Sets:
 2) [Data Set 2- Alcohol Consumption Dataset](https://www.kaggle.com/fivethirtyeight/fivethirtyeight-alcohol-consumption-dataset): This data set could perhaps supplement the first one as it goes in depth into the consumption of alcohol in various countries. 
 
 Info Visualizations:
-Info Visualization 1 (Chloropleth Map):
-![Chloropleth Example](https://gisgeography.com/wp-content/uploads/2016/08/Featured-Choropleth-Map-678x322.png "Chloropleth Map Example")
+Info Visualization 1 (Choropleth Map):
+![Choropleth Example](https://gisgeography.com/wp-content/uploads/2016/08/Featured-Choropleth-Map-678x322.png "Choropleth Map Example")
+Considering our data set works with various countries around the world, a Choropleth map might serve as an appropriate form of visualization. A Choropleth is a map in which different areas hold different levels of patterns or shadings in correspondence to the measured variable, as an example, a country with higher alcohol consumption may be shaded darker than one with less alcohol consumption.
+
+Info Visualization 2 (Bar Graph):
+![Bar Graph Example](https://upload.wikimedia.org/wikipedia/commons/9/98/Truncated_Bar_Graph.svg "Bar Graph Example")
