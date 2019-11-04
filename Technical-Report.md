@@ -1,1 +1,54 @@
-Blank.
+# Appendix: P2: Technical Report
+## Relationship Between Alcohol Consumption and Happiness
+### Project: HappyHour
+
+Team Members:
+Lionel Cheng, Austin Wu, Sarah Khan, Xiao Qi (Alan)
+
+Info-201: Technical Foundations of Informatics
+The Information School
+University of Washington
+Autumn 2019
+
+## 1.0 Introduction
+**What is the Problem?:** Alcohol has been a significant part of every culture and society since the beginning written history. The production of alcohol has evolved into the diverse selection of spirits, liquors, wines, and beers we have today. In modern society, people consume alcohol for almost any reason under the sun.  The problem we are studying is how alcohol ties into people's state of happiness, and if there is a causal relationship between the two.  Alcohol is used by many as a solution to depression, stress, or other mental illnesses, giving themselves a short term upper to help them cope.  This leads to unhealthy, addictive relationships with alcohol that more often than not result in a lower state of happiness and wellbeing.  As such, our group aims to understand the relationship between happiness and alcohol consumption by studying the “happiness” data collected throughout various countries as well as the access they have to alcohol.
+
+**Problem Situation:** The primary stakeholders for our project would most likely be mental health advocates and social scientists, as they are the people who would best utilize our data to help those who need (by enacting policies, or directing funding to rehabilitation centers). Alcoholics and pre-alcoholics would also benefit greatly from this data, as hopefully they will be able to use what we find to find a better path for themselves. We can also consider local and federal governments as stakeholders of this project, as they are the entities that are responsible for deciding how to regulate alcohol sales within their respective countries. A final possible stakeholder may be alcohol companies, so they can see where their businesses would perform the most effectively.
+
+**Why does it matter?:** Leading back to the problem statement, this matters because alcoholism is becoming more and more rampant among many demographics of our world populations **EDIT EDIT EDIT**
+
+our group wishes to find out if alcohol actually is the cause of an improvement in mood. Our research will provide basic evidence for alcohol companies and governments in their decisions on how to regulate alcohol sales for the benefit of the public or even whether or not it would be successful in various countries.
+
+**How will it be addressed?:** Our research will be conducted by analyzing the data found between multiple data sets, a minimum of two as of now. We will be using this data to present our findings and observations in an aesthetically clear and concise manner. One manner of doing so would be using R Studio’s ggplot2 package in order to create the appropriate data visualizations.
+
+**Research Questions:**
+1) How does alcohol consumption correlate with happiness levels in different countries?
+2) How does GDP affect alcohol consumption in different countries?
+
+**Possible Data Sets:**
+1) [Data Set 1- Happiness and Alcohol Consumption ](https://www.kaggle.com/marcospessotto/happiness-and-alcohol-consumption?fbclid=IwAR1m6_iknYXQGdBuRtb7G045el3rqqG3vXUjtRrya1EH_D-WxDiHxU0yBy0): This data set explores the relationship between alcohol consumption and happiness level (done on a scale from 1 to 10). It holds 100 observations (different countries) and 9 attributes.
+2) [Data Set 2- Alcohol Consumption Dataset](https://www.kaggle.com/fivethirtyeight/fivethirtyeight-alcohol-consumption-dataset): This data set could perhaps supplement the first one as it goes in depth into the consumption of alcohol in various countries. 
+
+**Info Visualizations:**
+
+Info Visualization 1 (Choropleth Map):
+![Choropleth Example](https://gisgeography.com/wp-content/uploads/2016/08/Featured-Choropleth-Map-678x322.png "Choropleth Map Example")
+Considering our data set works with various countries around the world, a Choropleth map might serve as an appropriate form of visualization. A Choropleth is a map in which different areas hold different levels of patterns or shadings in correspondence to the measured variable, as an example, a country with higher alcohol consumption may be shaded darker than one with less alcohol consumption.
+
+Info Visualization 2 (Bar Graph):
+![Bar Graph Example](https://upload.wikimedia.org/wikipedia/commons/9/98/Truncated_Bar_Graph.svg "Bar Graph Example")
+While simple, a bar graph works well to contrast the scales at which different countries consume alcohol, thus serving as an appropriate form of data visualization. A bar graph utilizes bars along an axis to represent individual categories in a variable, the length of the bar determines the size of the scale in the measured statistic.
+
+**Team Work Commitments:**
+Each week our team will meet on Fridays for 2 hours starting at 2pm.
+Our goal for this project is to find the most creative and aesthetically pleasing way to present our findings on our subject considering its quirky nature. As for roles, our team members all have different strengths in design and coding, therefore roles will be set during each stage of the project. Our team will communicate with each other for the duration of the project either in person during our own meetings and quiz section as well as online through Facebook Messenger. Feedback for teamwork will also be done during those meetings.
+
+**References:**
+
+Link to Choropleth map image: https://gisgeography.com/choropleth-maps-data-classification/
+
+Link to Bar Graph image: https://en.wikipedia.org/wiki/File:Truncated_Bar_Graph.svg
+
+Data Set 1 Link: https://www.kaggle.com/marcospessotto/happiness-and-alcohol-consumption?fbclid=IwAR1m6_iknYXQGdBuRtb7G045el3rqqG3vXUjtRrya1EH_D-WxDiHxU0yBy0
+
+Data Set 2 Link: https://www.kaggle.com/fivethirtyeight/fivethirtyeight-alcohol-consumption-dataset
