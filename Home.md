@@ -42,6 +42,7 @@ Our goal for this project is to find the most creative and aesthetically pleasin
 
 References:
 Link to Choropleth map image: https://gisgeography.com/choropleth-maps-data-classification/
+
 Link to Bar Graph image: https://en.wikipedia.org/wiki/File:Truncated_Bar_Graph.svg
 Data Set 1 Link: https://www.kaggle.com/marcospessotto/happiness-and-alcohol-consumption?fbclid=IwAR1m6_iknYXQGdBuRtb7G045el3rqqG3vXUjtRrya1EH_D-WxDiHxU0yBy0
 Data Set 2 Link: https://www.kaggle.com/fivethirtyeight/fivethirtyeight-alcohol-consumption-dataset
