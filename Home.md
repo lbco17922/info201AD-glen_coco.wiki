@@ -11,7 +11,7 @@ University of Washington
 Autumn 2019
 
 ## 1.0 Introduction
-What is the Problem?: Alcohol can often be seen as the source of depression and other mental illnesses, yet, many rely on its effects to relieve stress and bring themselves joy. As such, our group aims to understand the unique relationship between happiness levels and alcohol consumption by studying the “happiness” data collected throughout various countries as well as the access they have to alcohol.
+**What is the Problem?:** Alcohol can often be seen as the source of depression and other mental illnesses, yet, many rely on its effects to relieve stress and bring themselves joy. As such, our group aims to understand the unique relationship between happiness levels and alcohol consumption by studying the “happiness” data collected throughout various countries as well as the access they have to alcohol.
 
 **Problem Situation:** The primary stakeholders for our project would most likely be current or potential consumers of alcohol as they can utilize our data to make decisions on whether or not frequent/excessive alcohol consumption will help their moods in the long run. A possible secondary stakeholder may be governments deciding how to regulate alcohol sales within their respective countries. A final possible secondary stakeholder may be alcohol companies seeing where their businesses would perform the most effectively.
 
@@ -42,6 +42,7 @@ Our goal for this project is to find the most creative and aesthetically pleasin
 
 **References:**
 Link to Choropleth map image: https://gisgeography.com/choropleth-maps-data-classification/
+
 Link to Bar Graph image: https://en.wikipedia.org/wiki/File:Truncated_Bar_Graph.svg
 Data Set 1 Link: https://www.kaggle.com/marcospessotto/happiness-and-alcohol-consumption?fbclid=IwAR1m6_iknYXQGdBuRtb7G045el3rqqG3vXUjtRrya1EH_D-WxDiHxU0yBy0
 Data Set 2 Link: https://www.kaggle.com/fivethirtyeight/fivethirtyeight-alcohol-consumption-dataset
