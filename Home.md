@@ -28,4 +28,5 @@ Possible Data Sets:
 2) [Data Set 2- Alcohol Consumption Dataset](https://www.kaggle.com/fivethirtyeight/fivethirtyeight-alcohol-consumption-dataset): This data set could perhaps supplement the first one as it goes in depth into the consumption of alcohol in various countries. 
 
 Info Visualizations:
-
+Info Visualization 1 (Chloropleth Map):
+![Chloropleth Example](https://gisgeography.com/wp-content/uploads/2016/08/Featured-Choropleth-Map-678x322.png "Chloropleth Map Example")
