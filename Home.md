@@ -34,3 +34,5 @@ Considering our data set works with various countries around the world, a Chorop
 
 Info Visualization 2 (Bar Graph):
 ![Bar Graph Example](https://upload.wikimedia.org/wikipedia/commons/9/98/Truncated_Bar_Graph.svg "Bar Graph Example")
+While simple, a bar graph works well to contrast the scales at which different countries consume alcohol, thus serving as an appropriate form of data visualization. A bar graph utilizes bars along an axis to represent individual categories in a variable, the length of the bar determines the size of the scale in the measured statistic.
+
