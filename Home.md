@@ -42,7 +42,13 @@ Each week our team will meet on Fridays for 2 hours starting at 2pm.
 Our goal for this project is to find the most creative and aesthetically pleasing way to present our findings on our subject considering its quirky nature. As for roles, our team members all have different strengths in design and coding, therefore roles will be set during each stage of the project. Our team will communicate with each other for the duration of the project either in person during our own meetings and quiz section as well as online through Facebook Messenger. Feedback for teamwork will also be done during those meetings.
 
 
-APPENDIX 1:Data Dictionary:
+**APPENDIX 1: Data Dictionary:**
+
+**APPENDIX 2: REFLECTIONS:**
+
+Sarah Khan: This data set was interesting to analyze because this topic is so controversial, and I did not know that there were so many other factors that need to be analyzed to understand this topic fully. I also think that designing this into a map will be interesting and appealing because it will be more user interactive. It was a little frustrating getting the appendix 1 chart onto GitHub, other than that everything was done well. This project has helped me develop my identity as a thinker because I now know more methods on analyzing data, and know more innovative ways to present data on a certain subject- especially using different charts and visualizations. Also in the future for my other projects or professional work, I will be using different data sets to research a problem because then it gives better accurate results. 
+
+
 
 
 
