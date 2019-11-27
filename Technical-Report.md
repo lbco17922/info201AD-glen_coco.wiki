@@ -45,6 +45,15 @@ The layout and construction of our Shiny application is fairly simple. It involv
 
 The shiny application utilizes the data frames listed above from Kaggle. The code itself is organized by the Shiny server and UI, the scripts for the interactive data visualizations, and finally the data frames all in separate folders. As for the questions we will be answering I believe our data visualizations aim to answer the research questions stated above effectively and clearly.
 
+**Conclusion**
+
+The strengths and weaknesses of the project :  Strength : Alcohol has been a popular drink in the world. People tend to drink it during anytime for any reasons. This fact provides us with a chance to collect more information about alcohol consumption and the scale of alcohol markets such as wine or beer markets. After collecting information it will be easier for us to find the connection between happiness and alcohol consumption and the effects of GDP. In addition, because the reasons why people tend to drink are plenty, we may find more common points in order to make a conclusion. 
+Weaknesses: As we all know, there are different branches about this term, philosophy for example. Those beaches use different kinds of academical term to explain this happiness, so we have to set a clearly definition about happiness to forward our project. Moreover, the level of happiness is a tricky part for us in that we have to figure out the effects from alcohol to this level for making an integrated project. For result parts, this project may  perform the correlation between Alcohol and happiness and the GDP’s effects in different countries’ alcohol consumption, but there will be some interference factors such as miscounted data sets influence our result…
+
+Main lessons :  Data collection is one of the most important part for a project for the reason that this part almost control all the project. At first, we must collect enough information to form a dataset or list. After finishing first step, we then can continue our work such as analyze data set, find correlations, and make conclusions about this project. Back to our project, we find the amount of consumption and GDP in diverse countries. Then, we use this data to find the effects of alcohol in happiness and the impacts from GDP in order to figure out our research questions.
+
+Future Work : Now we got three basements about this project. These are happiness, alcohol, and GDP. It is possible for us to consider that is there somethings will also have impact on the level of happiness or what may also have some influences in alcohol consumption.
+
 
 **References:**
 
