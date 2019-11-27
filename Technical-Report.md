@@ -81,7 +81,7 @@ Alan Qi's Reflection:
 
 **Appendix 3: Use of Envisioning Cards**
 
-test
+Our main usage of the envisioning cards came from formulating our answers to P1, especially the research questions. An example of this was our usage of the direct and indirect stakeholders cards to come up with consumers, alcohol companies, and mental health practitioners. Another example of this would be the use of The Long Now card to consider why our research would be important to these stakeholders.
 
 **References:**
 
