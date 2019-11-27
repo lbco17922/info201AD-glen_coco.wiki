@@ -40,7 +40,10 @@ Info Visualization 2 (Bar Graph):
 While simple, a bar graph works well to contrast the scales at which different countries consume alcohol, thus serving as an appropriate form of data visualization. A bar graph utilizes bars along an axis to represent individual categories in a variable, the length of the bar determines the size of the scale in the measured statistic.
 
 **Technical Description of Shiny Application**
-test text.
+
+The layout and construction of our Shiny application is fairly simple. It involves a single page with a navigation bar on the top containing four tabs, each tab, when clicked, displays a different set of content to the users. The four tabs listed are a general summary tab, two data visualization tabs, and a conclusion tab. The summary and conclusion tabs are pretty self-explanatory, they contain text explaining the general premise of the project and our findings respectively. The data visualizations contain an interactive scatter plot and choropleth, a change up from the original plan in our P1 document. The reason why we decided to go with a scatter plot instead of the original bar plot was due to how much better we felt it displayed the contrasts between countries.
+
+The shiny application utilizes the data frames listed above from Kaggle. The code itself is organized by the Shiny server and UI, the scripts for the interactive data visualizations, and finally the data frames all in separate folders. As for the questions we will be answering I believe our data visualizations aim to answer the research questions stated above effectively and clearly.
 
 
 **References:**
