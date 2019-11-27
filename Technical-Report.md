@@ -39,9 +39,9 @@ Info Visualization 2 (Bar Graph):
 ![Bar Graph Example](https://upload.wikimedia.org/wikipedia/commons/9/98/Truncated_Bar_Graph.svg "Bar Graph Example")
 While simple, a bar graph works well to contrast the scales at which different countries consume alcohol, thus serving as an appropriate form of data visualization. A bar graph utilizes bars along an axis to represent individual categories in a variable, the length of the bar determines the size of the scale in the measured statistic.
 
-**Team Work Commitments:**
-Each week our team will meet on Fridays for 2 hours starting at 2pm.
-Our goal for this project is to find the most creative and aesthetically pleasing way to present our findings on our subject considering its quirky nature. As for roles, our team members all have different strengths in design and coding, therefore roles will be set during each stage of the project. Our team will communicate with each other for the duration of the project either in person during our own meetings and quiz section as well as online through Facebook Messenger. Feedback for teamwork will also be done during those meetings.
+**Technical Description of Shiny Application**
+test text.
+
 
 **References:**
 
