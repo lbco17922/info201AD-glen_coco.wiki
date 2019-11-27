@@ -56,17 +56,17 @@ Future Work : Now we got three basements about this project. These are happiness
 
 **Appendix 1: Data Dictionary**
 
-|   |   |   |   |
-|---|---|---|---|
-|   |   |   |   |
-|   |   |   |   |
-|   |   |   |   |
-|   |   |   |   |
-|   |   |   |   |
-|   |   |   |   |
-|   |   |   |   |
-|   |   |   |   |
-|   |   |   |   |
+| **Variable Name**     | **Description**                                          | **Data Type** | **Measurement Type** |
+|-------------------|------------------------------------------------------|-----------|------------------|
+| Country           | Name of Country                                      | String    | Nominal          |
+| Region            | Region of Country                                    | String    | Nominal          |
+| Hemisphere        | Hemisphere of Country                                | String    | Nominal          |
+| Happiness Score   |  A score scaled on 1 to 10,   with 10 being happiest | Float     | Ordinal          |
+| HDI               | Human Development Index                              | Integer   | Ratio            |
+| GDP Per Capita    | Gross Domestic Product index of country              | Float     | Ratio            |
+| Beer Per Capita   | Liters of beer consumption per capita                | Integer   | Interval         |
+| Spirit Per Capita | Liters of spirit consumption per capita              | Integer   | Interval         |
+| Wine Per Capita   | Liters of wine consumption per capita                | Integer   | Interval         |
 
 
 **References:**
