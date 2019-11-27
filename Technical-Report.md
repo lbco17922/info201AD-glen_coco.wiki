@@ -73,6 +73,16 @@ Future Work : Now we got three basements about this project. These are happiness
 
 Lionel Cheng's Reflection: Throughout this project I learned the importance of learning the basics when it comes to coding. Whilst I did have a background in Java Programming before coming to this class, learning the syntax for R came with its own set of quirks and challenges, forcing me to spend time learning from various sources to achieve the output I wanted. This was most likely the most challenging part of the project as it was much akin to learning a new language, requiring time and effort before being able to utilize it effectively.
 
+Austin Wu's Reflection:
+
+Sarah Khan's Reflection:
+
+Alan Qi's Reflection:
+
+**Appendix 3: Use of Envisioning Cards**
+
+test
+
 **References:**
 
 Link to Choropleth map image: https://gisgeography.com/choropleth-maps-data-classification/
