@@ -54,6 +54,20 @@ Main lessons :  Data collection is one of the most important part for a project 
 
 Future Work : Now we got three basements about this project. These are happiness, alcohol, and GDP. It is possible for us to consider that is there somethings will also have impact on the level of happiness or what may also have some influences in alcohol consumption.
 
+**Appendix 1: Data Dictionary**
+
+|   |   |   |   |
+|---|---|---|---|
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+
 
 **References:**
 
