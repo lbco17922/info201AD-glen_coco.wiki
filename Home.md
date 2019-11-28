@@ -1,7 +1,7 @@
 # Appendix: P1: Report Outline
 ## Happy Hour: A Glimpse at the Relationship Between Alcohol Consumption and Happiness Worldwide
 ### Project: HappyHour
-### App Link: [https://glencoco.shinyapps.io/](https://glencoco.shinyapps.io/)
+### App Link: [https://glencoco.shinyapps.io/happyhour/](https://glencoco.shinyapps.io/happyhour/)
 
 Team Members:
 Lionel Cheng, Austin Wu, Sarah Khan, Xiao Qi (Alan)
