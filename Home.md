@@ -50,8 +50,16 @@ This project has some strengths and weaknesses. We felt that the questions we ch
 
 Variable Name | Description | Data Type | Measurement Type
 --- | --- | --- | ---
-*Still* | `renders` | **nicely** | sdfs
-1 | 2 | 3 | 4
+Country | the name of the country that the row represents | categorical/factor | none
+Region | approximate geographical locator | categorical/factor | none
+Happiness Score | The average "happiness" score of a country, ranked on a 1-10 scale | numeric | ordinal
+HDI | Human Development Index by United Nations Development Programme | numeric | continuous
+GDP per Capita | GDP for each country in 2016, adjusted for population | numeric | continuous
+Beer Per Capita | beer consumption for each country in 2016, adjusted for population | numeric | continuous
+Spirits Per Capita | spirit for each country in 2016, adjusted for population | numeric | continuous
+Wine Per Capita | wine for each country in 2016, adjusted for population | numeric | continuous
+
+
 
 
 **APPENDIX 2: REFLECTIONS:**
@@ -60,10 +68,11 @@ Sarah Khan: This data set was interesting to analyze because this topic is so co
 
 Austin Wu: I felt that this project was an interesting task for us to get into, and I am glad that our group decided on a topic like alcohol consumption. Like Lionel, I don’t think this was something that was ever on my mind prior to being assigned this project and group, and I did not expect the information available on the topic to be so robust.  Wrangling the data into a useable form for this project was confusing at times but I can definitely thank the material from the course textbook and the practice we received in the homework assignments for carrying us through this.  Navigating Shiny really challenged the way I thought, as I had never worked with website building before, only terminal accessible programs or scripts. Now I had to consider things like responses, as well as user inputs and calls- coming onto the github and seeing barebones code already written down did not help with my comfort on the topic. In the future I would definitely work to be more proactive in helping my team, as I felt that although my contributions were substantial, timing wise I lagged a lot and so I imagine there was a degree of frustration around getting stuff started. I can confidently say that I learned a great deal from working on this project and I intend to take what I learned forward with me into other info and cs classes I take.
 
-
 Lionel Cheng: This project was definitely a new type of endeavor for me.  I found myself stepping forward and taking a stronger grip on the wheel for this project, something that I can't say I've done before.  I feel like working on this project tested my communication skills as well as team building and punctuality. I learned a lot about what it takes to work in a team of different minds, and how to navigate issues amicably to preserve the fabric of our group.  Not to mention the project itself- this topic was incredibly interesting and was not something I had ever considered to be quantifiable or observable, until someone mentioned it in brainstorming and we searched up relevant datasets that we could use.  In writing the Shiny application, I found that the time constraints we had really pushed my ability to troubleshoot, search up information, and figure things out for myself. I definitely have to say I have a newfound respect for people who contribute to StackOverflow and RStudio discussion pages, both for their willingness to share their knowledge but also for the sheer fact that they know R so well. I definitely intend to continue working on my skills as a programmer and data analyst, and hope to work on more projects with the Info department soon.
 
 
+**APPENDIX 3: Envisioning Cards:**
+We consulted the envisioning cards when trying to figure out what topic we should conduct our research analysis on. We considered things like social groups, social issues, and who our research would benefit if we carried through with it, or who it may even harm.  We ultimately settled on our topic after having a longer conversation about why we wanted to conduct a data analysis project anyway (beyond the fact that it was a class assignment).
 
 
 ***
