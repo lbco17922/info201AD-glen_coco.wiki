@@ -45,7 +45,10 @@ Our Shiny app is organized in a tab menu, so that the user can easily navigate b
 This project has some strengths and weaknesses. We felt that the questions we chose to answer and the topic we focused on were very socially significant, and this was what drove th emotivation to carry through the this project. However, we do concede that the data used was not the most useful on a personal level- while the results of this project are very telling of societal trends and clusters, it tells virtually nothing about the individual, and gives no insight into how people of certain socioeconomic statuses or social groups may be particularly affected. If anything, it is possible that a minority group (ex. super wealthy) may be over represented in this data analysis, and disproportionately affect the results and conclusions. In short, we do not know and we are unable to find out. In the future we definitely intend to try this analysis again with more specific granularity and a narrower scope from which to look into.
 
 **APPENDIX 1: Data Dictionary:**
-
+Variable Name | Description | Data Type | Measurement Type
+--- | --- | --- | ---
+*Still* | `renders` | **nicely**
+1 | 2 | 3
 **APPENDIX 2: REFLECTIONS:**
 
 Sarah Khan: This data set was interesting to analyze because this topic is so controversial, and I did not know that there were so many other factors that need to be analyzed to understand this topic fully. I also think that designing this into a map will be interesting and appealing because it will be more user interactive. It was a little frustrating getting the appendix 1 chart onto GitHub, other than that everything was done well. This project has helped me develop my identity as a thinker because I now know more methods on analyzing data, and know more innovative ways to present data on a certain subject- especially using different charts and visualizations. Also in the future for my other projects or professional work, I will be using different data sets to research a problem because then it gives better accurate results. 
