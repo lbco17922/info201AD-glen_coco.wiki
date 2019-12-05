@@ -11,77 +11,72 @@ University of Washington
 Autumn 2019
 
 ## 1.0 Introduction
-**What is the Problem?:** Alcohol has been a significant part of every culture and society since the beginning written history. The production of alcohol has evolved into the diverse selection of spirits, liquors, wines, and beers we have today. In modern society, people consume alcohol for almost any reason under the sun.  The problem we are studying is how alcohol ties into people's state of happiness, and if there is a causal relationship between the two.  Alcohol is used by many as a solution to depression, stress, or other mental illnesses, giving themselves a short term upper to help them cope.  This leads to unhealthy, addictive relationships with alcohol that more often than not result in a lower state of happiness and wellbeing.  As such, our group aims to understand the relationship between happiness and alcohol consumption by studying the “happiness” data collected throughout various countries as well as the access they have to alcohol.
+**What is the Problem?:** Alcohol can often be seen as the source of depression and other mental illnesses, yet, many rely on its effects to relieve stress and bring themselves joy. As such, our group aims to understand the unique relationship between happiness levels and alcohol consumption by studying the “happiness” data collected throughout various countries as well as the access they have to alcohol.
 
-**Problem Situation:** The primary stakeholders for our project would most likely be mental health advocates and social scientists, as they are the people who would best utilize our data to help those who need (by enacting policies, or directing funding to rehabilitation centers). Alcoholics and pre-alcoholics would also benefit greatly from this data, as hopefully they will be able to use what we find to find a better path for themselves. We can also consider local and federal governments as stakeholders of this project, as they are the entities that are responsible for deciding how to regulate alcohol sales within their respective countries. A final possible stakeholder may be alcohol companies, so they can see where their businesses would perform the most effectively.
+**Problem Situation:** The primary stakeholders for our project would most likely be current or potential consumers of alcohol as they can utilize our data to make decisions on whether or not frequent/excessive alcohol consumption will help their moods in the long run. A possible secondary stakeholder may be governments deciding how to regulate alcohol sales within their respective countries. A final possible secondary stakeholder may be alcohol companies seeing where their businesses would perform the most effectively.
 
-**Why does it matter?:** Leading back to the problem statement, this matters because alcoholism is becoming more and more rampant among many demographics of our world populations **EDIT EDIT EDIT**
-
-our group wishes to find out if alcohol actually is the cause of an improvement in mood. Our research will provide basic evidence for alcohol companies and governments in their decisions on how to regulate alcohol sales for the benefit of the public or even whether or not it would be successful in various countries.
+**Why does it matter?:** Leading back to the problem statement, this matters because our group wishes to find out if alcohol actually is the cause of an improvement in mood. Our research will provide basic evidence for alcohol companies and governments in their decisions on how to regulate alcohol sales for the benefit of the public or even whether or not it would be successful in various countries.
 
 **How will it be addressed?:** Our research will be conducted by analyzing the data found between multiple data sets, a minimum of two as of now. We will be using this data to present our findings and observations in an aesthetically clear and concise manner. One manner of doing so would be using R Studio’s ggplot2 package in order to create the appropriate data visualizations.
 
 **Research Questions:**
 1) How does alcohol consumption correlate with happiness levels in different countries?
-2) How does this relationship change throughout various regions?
+2) How does GDP affect alcohol consumption in different countries?
 
 **Possible Data Sets:**
-1) [Data Set 1- Happiness and Alcohol Consumption ](https://www.kaggle.com/marcospessotto/happiness-and-alcohol-consumption?fbclid=IwAR1m6_iknYXQGdBuRtb7G045el3rqqG3vXUjtRrya1EH_D-WxDiHxU0yBy0): This data set explores the relationship between alcohol consumption and happiness level (done on a scale from 1 to 10). It holds 100 observations (different countries) and 9 attributes.
-2) [Data Set 2- Alcohol Consumption Dataset](https://www.kaggle.com/fivethirtyeight/fivethirtyeight-alcohol-consumption-dataset): This data set could perhaps supplement the first one as it goes in depth into the consumption of alcohol in various countries. 
+1) [Data Set 1- Happiness and Alcohol Consumption ](https://www.kaggle.com/marcospessotto/happiness-and-alcohol-consumption?fbclid=IwAR1m6_iknYXQGdBuRtb7G045el3rqqG3vXUjtRrya1EH_D-WxDiHxU0yBy0): 
+This data set explores the relationship between alcohol consumption and happiness level (done on a scale from 1 to 10). It holds 100 observations (different countries) and 9 attributes, detailing geographical information as well as GDP and alcohol consumption data. We accessed this dataset on Kaggle, and the dataset itself was compiled from publicly accessible information. This dataset has rather large granularity, as it only contains information at a country-level scale- individuals, communities and groups are not represented in this way.
+2) [Data Set 2- Alcohol Consumption Dataset](https://www.kaggle.com/fivethirtyeight/fivethirtyeight-alcohol-consumption-dataset): This data set supplements the first one as it goes into more depth on the consumption habits of alcohol in various countries. It was created by FiveThirtyEight, a media/news group. This dataset contains information on 100 countries, detailing the gathered number of __ types of drink consumed per capita, per day. Again, since this dataset contains observations made at a very large granularity, different social groups are not represented- as such, it is possible that a minority group may be over representing the data for the rest of the country.
 
 **Info Visualizations:**
 
 Info Visualization 1 (Choropleth Map):
 ![Choropleth Example](https://gisgeography.com/wp-content/uploads/2016/08/Featured-Choropleth-Map-678x322.png "Choropleth Map Example")
-Considering our data set works with various countries around the world, a Choropleth map might serve as an appropriate form of visualization. A Choropleth is a map in which different areas hold different levels of patterns or shadings in correspondence to the measured variable, as an example, a country with higher alcohol consumption may be shaded darker than one with less alcohol consumption.
+Considering our data set works with various countries around the world, a Choropleth map serve as an appropriate form of visualization. A Choropleth is a map in which different areas hold different levels of patterns or shadings in correspondence to the measured variable, as an example, a country with higher alcohol consumption may be shaded darker than one with less alcohol consumption.  This is a strongly useful visualization format as it gives us an idea of the geographic relationships, if any exist, for consumption patterns and domestic happiness.
 
-Info Visualization 2 (Bar Graph):
-![Bar Graph Example](https://upload.wikimedia.org/wikipedia/commons/9/98/Truncated_Bar_Graph.svg "Bar Graph Example")
-While simple, a bar graph works well to contrast the scales at which different countries consume alcohol, thus serving as an appropriate form of data visualization. A bar graph utilizes bars along an axis to represent individual categories in a variable, the length of the bar determines the size of the scale in the measured statistic.
+Info Visualization 2 (Scatter Plot):
 
-**Technical Description of Shiny Application**
+While simple, we felt a scatter plot was the best choice to demonstrate the trends and relationships between alcohol consumption and happiness. By allowing the user to select only a certain region, we are able to specify on a geographic basis what countries to include on a small scale plot. This reduces variance in the observations considered, and we can consider instead more specific nuances that may influence what we see.  For instance, for african countries we can observe that the regression line for happiness and alcohol consumption is very steep- this tells us that, generally speaking, in those communities/countries alcohol is not as heavily relied on for people to feel happy. This would be in stark contradiction with certain other countries, which is why this visualization method is effective.
 
-The layout and construction of our Shiny application is fairly simple. It involves a single page with a navigation bar on the top containing four tabs, each tab, when clicked, displays a different set of content to the users. The four tabs listed are a general summary tab, two data visualization tabs, and a conclusion tab. The summary and conclusion tabs are pretty self-explanatory, they contain text explaining the general premise of the project and our findings respectively. The data visualizations contain an interactive scatter plot and choropleth, a change up from the original plan in our P1 document. The reason why we decided to go with a scatter plot instead of the original bar plot was due to how much better we felt it displayed the contrasts between countries.
+**Shiny Application Description:**
+Our Shiny app is organized in a tab menu, so that the user can easily navigate between the different pages at once.  The main navigational options are to access information on our motivation (essentially the wiki page), two tabs to look at interactive graphs, then resources acknowledgements and conclusions.  To create our data visualizations we used the ggplot2, plotly, and leaflet libraries. We also used rgdal and dplyr to manipulate the data on the helper pages. The code was organized hierarchically, such that all data files (ex. .csv) were in a folder to be accessed, and server, ui, and app files were located in the parent file to that.  All the data used for this project were downloaded from Kaggle and accessed locally, both for convenience to us as well as security in having that information accessible.
 
-The shiny application utilizes the data frames listed above from Kaggle. The code itself is organized by the Shiny server and UI, the scripts for the interactive data visualizations, and finally the data frames all in separate folders. As for the questions we will be answering I believe our data visualizations aim to answer the research questions stated above effectively and clearly.
+**Shiny Application Description:**
+This project has some strengths and weaknesses. We felt that the questions we chose to answer and the topic we focused on were very socially significant, and this was what drove th emotivation to carry through the this project. However, we do concede that the data used was not the most useful on a personal level- while the results of this project are very telling of societal trends and clusters, it tells virtually nothing about the individual, and gives no insight into how people of certain socioeconomic statuses or social groups may be particularly affected. If anything, it is possible that a minority group (ex. super wealthy) may be over represented in this data analysis, and disproportionately affect the results and conclusions. In short, we do not know and we are unable to find out. In the future we definitely intend to try this analysis again with more specific granularity and a narrower scope from which to look into.
 
-**Conclusion**
-
-The strengths and weaknesses of the project :  Strength : Alcohol has been a popular drink in the world. People tend to drink it during anytime for any reasons. This fact provides us with a chance to collect more information about alcohol consumption and the scale of alcohol markets such as wine or beer markets. After collecting information it will be easier for us to find the connection between happiness and alcohol consumption and the effects of GDP. In addition, because the reasons why people tend to drink are plenty, we may find more common points in order to make a conclusion. 
-Weaknesses: As we all know, there are different branches about this term, philosophy for example. Those beaches use different kinds of academical term to explain this happiness, so we have to set a clearly definition about happiness to forward our project. Moreover, the level of happiness is a tricky part for us in that we have to figure out the effects from alcohol to this level for making an integrated project. For result parts, this project may  perform the correlation between Alcohol and happiness and the GDP’s effects in different countries’ alcohol consumption, but there will be some interference factors such as miscounted data sets influence our result…
-
-Main lessons :  Data collection is one of the most important part for a project for the reason that this part almost control all the project. At first, we must collect enough information to form a dataset or list. After finishing first step, we then can continue our work such as analyze data set, find correlations, and make conclusions about this project. Back to our project, we find the amount of consumption and GDP in diverse countries. Then, we use this data to find the effects of alcohol in happiness and the impacts from GDP in order to figure out our research questions.
-
-Future Work : Now we got three basements about this project. These are happiness, alcohol, and GDP. It is possible for us to consider that is there somethings will also have impact on the level of happiness or what may also have some influences in alcohol consumption.
-
-**Appendix 1: Data Dictionary**
-
-| **Variable Name**     | **Description**                                          | **Data Type** | **Measurement Type** |
-|-------------------|------------------------------------------------------|-----------|------------------|
-| Country           | Name of Country                                      | String    | Nominal          |
-| Region            | Region of Country                                    | String    | Nominal          |
-| Hemisphere        | Hemisphere of Country                                | String    | Nominal          |
-| Happiness Score   |  A score scaled on 1 to 10,   with 10 being happiest | Float     | Ordinal          |
-| HDI               | Human Development Index                              | Integer   | Ratio            |
-| GDP Per Capita    | Gross Domestic Product index of country              | Float     | Ratio            |
-| Beer Per Capita   | Liters of beer consumption per capita                | Integer   | Interval         |
-| Spirit Per Capita | Liters of spirit consumption per capita              | Integer   | Interval         |
-| Wine Per Capita   | Liters of wine consumption per capita                | Integer   | Interval         |
+**APPENDIX 1: Data Dictionary:**
 
 
-**Appendix 2: Reflections**
 
-Lionel Cheng's Reflection: Throughout this project I learned the importance of learning the basics when it comes to coding. Whilst I did have a background in Java Programming before coming to this class, learning the syntax for R came with its own set of quirks and challenges, forcing me to spend time learning from various sources to achieve the output I wanted. This was most likely the most challenging part of the project as it was much akin to learning a new language, requiring time and effort before being able to utilize it effectively.
+Variable Name | Description | Data Type | Measurement Type
+--- | --- | --- | ---
+Country | the name of the country that the row represents | categorical/factor | none
+Region | approximate geographical locator | categorical/factor | none
+Happiness Score | The average "happiness" score of a country, ranked on a 1-10 scale | numeric | ordinal
+HDI | Human Development Index by United Nations Development Programme | numeric | continuous
+GDP per Capita | GDP for each country in 2016, adjusted for population | numeric | continuous
+Beer Per Capita | beer consumption for each country in 2016, adjusted for population | numeric | continuous
+Spirits Per Capita | spirit for each country in 2016, adjusted for population | numeric | continuous
+Wine Per Capita | wine for each country in 2016, adjusted for population | numeric | continuous
 
-Austin Wu's Reflection:
 
-Sarah Khan's Reflection:
 
-Alan Qi's Reflection:
 
-**Appendix 3: Use of Envisioning Cards**
+**APPENDIX 2: REFLECTIONS:**
 
-Our main usage of the envisioning cards came from formulating our answers to P1, especially the research questions. An example of this was our usage of the direct and indirect stakeholders cards to come up with consumers, alcohol companies, and mental health practitioners. Another example of this would be the use of The Long Now card to consider why our research would be important to these stakeholders.
+Sarah Khan: This data set was interesting to analyze because this topic is so controversial, and I did not know that there were so many other factors that need to be analyzed to understand this topic fully. I also think that designing this into a map will be interesting and appealing because it will be more user interactive. It was a little frustrating getting the appendix 1 chart onto GitHub, other than that everything was done well. This project has helped me develop my identity as a thinker because I now know more methods on analyzing data, and know more innovative ways to present data on a certain subject- especially using different charts and visualizations. Also in the future for my other projects or professional work, I will be using different data sets to research a problem because then it gives better accurate results. 
+
+Austin Wu: I felt that this project was an interesting task for us to get into, and I am glad that our group decided on a topic like alcohol consumption. Like Lionel, I don’t think this was something that was ever on my mind prior to being assigned this project and group, and I did not expect the information available on the topic to be so robust.  Wrangling the data into a useable form for this project was confusing at times but I can definitely thank the material from the course textbook and the practice we received in the homework assignments for carrying us through this.  Navigating Shiny really challenged the way I thought, as I had never worked with website building before, only terminal accessible programs or scripts. Now I had to consider things like responses, as well as user inputs and calls- coming onto the github and seeing barebones code already written down did not help with my comfort on the topic. In the future I would definitely work to be more proactive in helping my team, as I felt that although my contributions were substantial, timing wise I lagged a lot and so I imagine there was a degree of frustration around getting stuff started. I can confidently say that I learned a great deal from working on this project and I intend to take what I learned forward with me into other info and cs classes I take.
+
+Lionel Cheng: This project was definitely a new type of endeavor for me.  I found myself stepping forward and taking a stronger grip on the wheel for this project, something that I can't say I've done before.  I feel like working on this project tested my communication skills as well as team building and punctuality. I learned a lot about what it takes to work in a team of different minds, and how to navigate issues amicably to preserve the fabric of our group.  Not to mention the project itself- this topic was incredibly interesting and was not something I had ever considered to be quantifiable or observable, until someone mentioned it in brainstorming and we searched up relevant datasets that we could use.  In writing the Shiny application, I found that the time constraints we had really pushed my ability to troubleshoot, search up information, and figure things out for myself. I definitely have to say I have a newfound respect for people who contribute to StackOverflow and RStudio discussion pages, both for their willingness to share their knowledge but also for the sheer fact that they know R so well. I definitely intend to continue working on my skills as a programmer and data analyst, and hope to work on more projects with the Info department soon.
+
+
+**APPENDIX 3: Envisioning Cards:**
+We consulted the envisioning cards when trying to figure out what topic we should conduct our research analysis on. We considered things like social groups, social issues, and who our research would benefit if we carried through with it, or who it may even harm.  We ultimately settled on our topic after having a longer conversation about why we wanted to conduct a data analysis project anyway (beyond the fact that it was a class assignment).
+
+
+***
+
 
 **References:**
 
@@ -92,3 +87,6 @@ Link to Bar Graph image: https://en.wikipedia.org/wiki/File:Truncated_Bar_Graph.
 Data Set 1 Link: https://www.kaggle.com/marcospessotto/happiness-and-alcohol-consumption?fbclid=IwAR1m6_iknYXQGdBuRtb7G045el3rqqG3vXUjtRrya1EH_D-WxDiHxU0yBy0
 
 Data Set 2 Link: https://www.kaggle.com/fivethirtyeight/fivethirtyeight-alcohol-consumption-dataset
+
+***
+````
