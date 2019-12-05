@@ -21,7 +21,7 @@ Autumn 2019
 
 **Research Questions:**
 1) How does alcohol consumption correlate with happiness levels in different countries?
-2) How does GDP affect alcohol consumption in different countries?
+2) How does this relationship vary across different regions?
 
 **Possible Data Sets:**
 1) [Data Set 1- Happiness and Alcohol Consumption ](https://www.kaggle.com/marcospessotto/happiness-and-alcohol-consumption?fbclid=IwAR1m6_iknYXQGdBuRtb7G045el3rqqG3vXUjtRrya1EH_D-WxDiHxU0yBy0): 
